@@ -8,7 +8,7 @@ PHP5+, CakePHP 1.3+, [phpseclib](http://phpseclib.sourceforge.net/) (for SFTP)
 
 ## Manual
 
-* [[How To Install]]
+* [[How To Setup]]
 * [[Usage]]
 
 ## License
