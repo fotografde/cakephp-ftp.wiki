@@ -4,7 +4,7 @@
 
 PHP5+, CakePHP 1.3+, [phpseclib](http://phpseclib.sourceforge.net/) (for SFTP)
 
-*phpseclib is a pure-PHP secure communications library that you simply throw into your vendors folder; more info on the how to install page.*
+*phpseclib is a pure-PHP secure communications library that you simply throw into your vendors folder; more info on the how to setup page.*
 
 ## Manual
 
