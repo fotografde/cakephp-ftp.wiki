@@ -54,6 +54,10 @@ You can also dynamically connect at any time. First just make sure you don't hav
 		'type' => 'ssh',
 	));
 
+## SFTP/SSH Setup
+
+This plugin uses [phpseclib](http://phpseclib.sourceforge.net/), a pure-PHP secure communications library written by TerraFrost (Jim Wigginton). Simply download the library and extract it into a folder named *phpseclib* in your *vendors* folder.
+
 ## Examples
 
 Check the *controllers/client_controller.php* in the package for examples.
