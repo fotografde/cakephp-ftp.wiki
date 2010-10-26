@@ -63,7 +63,7 @@ Download a remote file to local server.
 
 It is advised to put try/catch statements around any code that uses this plugin as shown in the examples above.
 
-## Custom Model
+## Extend Model
 
 If you are looking to modify the model without having to modify the cakeftp plugin (that is bad unless you are contributing!) do:
 
