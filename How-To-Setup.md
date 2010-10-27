@@ -58,6 +58,28 @@ You can also dynamically connect at any time. First just make sure you don't hav
 
 This plugin uses [phpseclib](http://phpseclib.sourceforge.net/), a pure-PHP secure communications library written by TerraFrost (Jim Wigginton). Simply download the library and extract it into a folder named *phpseclib* in your *vendors* folder.
 
+## Other Config Options
+
+	var $cakeftp = array(
+		'datasource' => 'ftp.ftp',
+		'host' => 'example.com',
+		'username' => 'testuser',
+		'password' => '1234',
+		'type' => 'ftp',
+		
+		// FTP SPECIFIC
+		'passive' => true,	// PASSIVE MODE
+		'timeout' => 5,		// IN SECONDS
+
+		/**
+		 * CACHING
+		 * Set the name of a cache config or 
+		 * set to true to use the default cakeftp one
+		 */
+		'cache' => false,
+	);
+
+
 ## Examples
 
 Check the *controllers/client_controller.php* in the package for examples.
