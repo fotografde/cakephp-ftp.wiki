@@ -8,6 +8,16 @@ All the examples here assume you are connected. Refer to the [[How To Setup]] pa
 		public $uses = array('Ftp.Ftp');
 	}
 
+## Use Anywhere
+
+	App::import('Model', 'Ftp.Ftp');
+	$Ftp = new Ftp();
+	$connected = $Ftp->connect(array(
+		'host' => 'example.com',
+		'user' => 'test',
+		'password' => '1234',
+	));
+
 ## List
 
 Return a list of files from a given folder:
