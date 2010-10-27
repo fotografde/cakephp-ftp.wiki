@@ -4,7 +4,8 @@
 
 Extract the contents of the cakeftp package into *app/plugins/ftp/* or use [git clone](http://www.kernel.org/pub/software/scm/git/docs/git-clone.html) or [git submodule](http://www.kernel.org/pub/software/scm/git/docs/git-submodule.html) in your plugins folder:
 
-`git clone git://github.com/shama/cakeftp.git ftp`
+	cd app/plugins
+	git clone git://github.com/shama/cakeftp.git ftp
 
 ## Connection Setup
 
