@@ -14,7 +14,7 @@ All the examples here assume you are connected. Refer to the [[How To Setup]] pa
 	$Ftp = new Ftp();
 	$connected = $Ftp->connect(array(
 		'host' => 'example.com',
-		'user' => 'test',
+		'username' => 'test',
 		'password' => '1234',
 	));
 
