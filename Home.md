@@ -2,7 +2,7 @@
 
 ## Requirements
 
-PHP5.2.6+, CakePHP 2.0+
+PHP 5.2.6+, CakePHP 2.0+
 
 ## Quickly!
 
