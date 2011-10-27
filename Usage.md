@@ -10,7 +10,7 @@ All the examples here assume you are connected. Refer to the [[How To Setup]] pa
 
 ## Use Anywhere
 
-	App::import('Model', 'Ftp.Ftp');
+	App::uses('Ftp', 'Ftp.Model');
 	$Ftp = new Ftp();
 	$connected = $Ftp->connect(array(
 		'host' => 'example.com',
@@ -77,7 +77,7 @@ It is advised to put try/catch statements around any code that uses this plugin 
 
 If you are looking to modify the model without having to modify the cakeftp plugin (that is bad unless you are contributing!) do:
 
-	App::import('Model', 'Ftp.Ftp');
+	App::uses('Ftp', 'Ftp.Model');
 	class YourThing extends Ftp {
 		function beforeSave() {
 			// Do something before upload/download
@@ -87,5 +87,5 @@ If you are looking to modify the model without having to modify the cakeftp plug
 
 ## More Examples
 
-Take a look at the *controllers/client_controller.php* for more examples.
+Take a look at the *controllers/client_controller.php* or the Test Cases for more examples.
 
