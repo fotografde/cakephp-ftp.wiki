@@ -2,9 +2,7 @@
 
 ## Requirements
 
-PHP5+, CakePHP 1.3+, [phpseclib](http://phpseclib.sourceforge.net/) (for SFTP)
-
-*phpseclib is a pure-PHP secure communications library that you simply throw into your vendors folder; more info on the how to setup page.*
+PHP5.2.6+, CakePHP 2.0+
 
 ## Quickly!
 
@@ -25,7 +23,7 @@ CakeFTP is offered under an [MIT license](http://www.opensource.org/licenses/mit
 
 ## Copyright
 
-2010 Kyle Robinson Young, [kyletyoung.com](http://kyletyoung.com)
+2011 Kyle Robinson Young, [dontkry.com](http://dontkry.com)
 
 If you found this release useful please let the author know! Follow on [Twitter](http://twitter.com/kyletyoung)
 
