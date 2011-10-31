@@ -93,16 +93,26 @@ Every server is different. Included in this plugin is a method that attempts to 
 	class MyFtp extends Ftp {
 		public function parseFtpResults($raw = array(), $path = null, $config = array()) {
 			// Parse $raw
-			return array(
-				'path'		=> '/remote/path/',
-				'filename'	=> 'name-of-file',
-				'is_dir'	=> 0,
-				'is_link'	=> 0,
-				'size'		=> 0,
-				'chmod'		=> '0644',
-				'mtime'		=> 0,
-				'raw'		=> '',
-			);
+			$out = array();
+			foreach ($raw as $val) {
+				$filename = trim(strrchr($val, ' '));
+				$out[] = array(
+					'path'		=> '/testpath',
+					'filename'	=> $filename,
+					'is_dir'	=> 0,
+					'is_link'	=> 0,
+					'size'		=> 0,
+					'chmod'		=> '0644',
+					'mtime'		=> 0,
+					'raw'		=> $val,
+				);
+			}
+			/**
+			 * Could even parse based on config type or systype
+			 * if ($config['type'] == 'ssh') { ... }
+			 * if ($config['systype'] == 'UNIX') { ... }
+			 */
+			return $out;
 		}
 	}
 
