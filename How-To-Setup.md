@@ -71,6 +71,9 @@ This plugin uses [phpseclib](http://phpseclib.sourceforge.net/), a pure-PHP secu
 		// FTP SPECIFIC
 		'passive' => true,	// PASSIVE MODE
 		'timeout' => 5,		// IN SECONDS
+                
+                // LS CMD: Set to the dir listing command of your choice
+                'ls_cmd' => 'ls -l -A --time-style=long-iso',
 
 		/**
 		 * CACHING
