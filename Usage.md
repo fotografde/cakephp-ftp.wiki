@@ -85,6 +85,27 @@ If you are looking to modify the model without having to modify the cakeftp plug
 		}
 	}
 
+## Override the FTP Find Results
+
+Every server is different. Included in this plugin is a method that attempts to parse the file listing results the best that it can. Although its not perfect. If you would like to override the plugin and write your own file listing parser do so by doing:
+
+	App::uses('Ftp', 'Ftp.Model');
+	class MyFtp extends Ftp {
+		public function parseFtpResults($raw = array(), $path = null, $config = array()) {
+			// Parse $raw
+			return array(
+				'path'		=> '/remote/path/',
+				'filename'	=> 'name-of-file',
+				'is_dir'	=> 0,
+				'is_link'	=> 0,
+				'size'		=> 0,
+				'chmod'		=> '0644',
+				'mtime'		=> 0,
+				'raw'		=> '',
+			);
+		}
+	}
+
 ## More Examples
 
 Take a look at the *controllers/client_controller.php* or the Test Cases for more examples.
