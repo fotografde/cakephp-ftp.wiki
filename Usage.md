@@ -85,9 +85,9 @@ If you are looking to modify the model without having to modify the cakeftp plug
 		}
 	}
 
-## Override the FTP Find Results
+## Override the FTP Found Results
 
-Every server is different. Included in this plugin is a method that attempts to parse the file listing results the best that it can. Although its not perfect. If you would like to override the plugin and write your own file listing parser do so by doing:
+Every server is different. Included in this plugin is a method that attempts to parse the file listing results the best that it can. Although its not perfect. If you would like to override the plugin and write your own file listing parser you can do so:
 
 	App::uses('Ftp', 'Ftp.Model');
 	class MyFtp extends Ftp {
