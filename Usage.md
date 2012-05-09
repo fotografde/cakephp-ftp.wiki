@@ -54,7 +54,7 @@ Download a remote file to local server.
 			'direction' => 'down',
 		))) {
 			echo 'Success!';
-		}	
+		}
 	} catch (Exception $e) {
 		debug($e->getMessage());
 	}
@@ -118,5 +118,5 @@ Every server is different. Included in this plugin is a method that attempts to 
 
 ## More Examples
 
-Take a look at the *controllers/client_controller.php* or the Test Cases for more examples.
+Take a look at the *Controller/ClientController.php* or the Test Cases for more examples.
 
