@@ -8,8 +8,8 @@ PHP 5.2.6+, CakePHP 2.0+
 
 Built into this plugin is a web based FTP client but it is disabled by default for security. Here is how to try it out:
 
-1. Extract this package into the *app/plugins/ftp/* folder.
-2. In your *app/config/bootstrap.php* file add the following line: `Configure::write('Cakeftp.enabled', true);`
+1. Extract this package into the *app/Plugin/Ftp/* folder.
+2. In your *app/Config/bootstrap.php* file add the following line: `Configure::write('Cakeftp.enabled', true);`
 3. Point your browser to http://yourwebsite.com/ftp/client
 
 ## Manual
